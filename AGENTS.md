@@ -1,6 +1,6 @@
-# Sobre el proyecto
+# About the project
 
-Mis Mangos is a project developed with NextJS, PrismaORM, PostgreSQL, and Shadcn. It's an expense tracker where, month by month, I maintain a checklist of the things I pay for and how much I spent. It allows me to estimate my expenses in a simple and easy way. Although it has login with BetterAuth, for now only I use it.
+Speed PDF is an online creator that allows people to easily create their PDF structure using React-PDF with a drag-and-drop style.
 
 ## Dependencias
 -NextJs
