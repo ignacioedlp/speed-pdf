@@ -86,7 +86,7 @@ function PaletteItem({
         <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-white/6 bg-white/3 transition group-hover:border-cyan-500/20 group-hover:bg-cyan-500/8">
           <Icon className="h-4 w-4 text-slate-500 transition group-hover:text-cyan-400" />
         </div>
-        <div className="min-w-0">
+        <div className="min-w-0 flex flex-col items-start">
           <p className="truncate text-xs font-semibold text-slate-300 group-hover:text-white">
             {label}
           </p>
